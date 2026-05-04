@@ -1,0 +1,5 @@
+PyMuPDF
+openpyxl
+rapidocr_onnxruntime
+Pillow
+opencv-python
